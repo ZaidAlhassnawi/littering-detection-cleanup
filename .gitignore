@@ -1,0 +1,67 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local data: keep documentation and small metadata tables only
+/data/*
+!/data/README.md
+!/data/manifest.csv
+
+# Model weights and generated outputs stay local
+/models/*
+!/models/README.md
+/outputs/*
+!/outputs/README.md
+/runs/
+
+# Media, weights and database files wherever generated
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.wmv
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.h5
+*.hdf5
+*.safetensors
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
