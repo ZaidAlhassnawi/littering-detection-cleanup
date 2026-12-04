@@ -1,0 +1,5 @@
+# All project changes require the team leader's code-owner review.
+* @ZaidAlhassnawi
+
+# Keep ownership rules under the same review.
+/.github/CODEOWNERS @ZaidAlhassnawi
