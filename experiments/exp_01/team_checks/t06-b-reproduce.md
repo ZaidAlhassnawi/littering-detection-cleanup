@@ -13,7 +13,7 @@
 
 ## 2. Python & Library Versions
 - Python: 3.13.7 (.venv)
-- OpenCV: <OPENCV_VERSION>
+- OpenCV: 5.1.0.95
 - torch: 2.15.0+cpu
 - torchvision: 0.29.2+cpu
 - ultralytics: 8.4.227
@@ -34,4 +34,5 @@
 
 ## 6. Issues Encountered & Fixes
 - Initial git push returned HTTP 403 before accepting repository collaborator invitation; resolved after accepting the invitation and pushing to branch task/t06-b-reproduce.
+
 
