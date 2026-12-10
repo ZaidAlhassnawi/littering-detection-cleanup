@@ -25,12 +25,13 @@
 
 ## 4. Frames Processed & Runtime
 - Frames processed: 795 frames
-- Preprocess: <PREPROCESS_TIME>
-- Inference: <INFERENCE_TIME>
-- Postprocess: <POSTPROCESS_TIME>
+- Preprocess: 0.6 ms/frame
+- Inference: 10.9 ms/frame
+- Postprocess: 0.4 ms/frame
 
 ## 5. Output Video Verification
 - Status: Output video watched and verified with visible detection bounding boxes.
 
 ## 6. Issues Encountered & Fixes
 - Initial git push returned HTTP 403 before accepting repository collaborator invitation; resolved after accepting the invitation and pushing to branch task/t06-b-reproduce.
+
