@@ -13,6 +13,7 @@
 
 ## 2. Python & Library Versions
 - Python: 3.13.7 (.venv)
+- OpenCV: <OPENCV_VERSION>
 - torch: 2.15.0+cpu
 - torchvision: 0.29.2+cpu
 - ultralytics: 8.4.227
@@ -20,11 +21,13 @@
 - ultralytics-thop: 2.2.5
 
 ## 3. pip check Result
-- *(Add exact python -m pip check output here)*
+- No broken requirements found.
 
 ## 4. Frames Processed & Runtime
 - Frames processed: 795 frames
-- Speed / Runtime: *(Add inference speed / runtime values here if available)*
+- Preprocess: <PREPROCESS_TIME>
+- Inference: <INFERENCE_TIME>
+- Postprocess: <POSTPROCESS_TIME>
 
 ## 5. Output Video Verification
 - Status: Output video watched and verified with visible detection bounding boxes.
