@@ -2,12 +2,16 @@
 
 ## 1. Device Specifications
 - OS: Windows 11
-- Processor: Intel
+- Processor: 12th Gen Intel(R) Core(TM) i7-12700H
 - RAM: 16GB
 - Device: ASUS Vivobook
 
 ## 2. Environment & Libraries
-- Python Version: 3.12
+- Python Version: 3.12.6
+- PyTorch Version: 2.15.0+cpu
+- Torchvision Version: 0.29.2+cpu
+- Ultralytics Version: 8.4.227
+- OpenCV Version: 5.1.0
 - **Libraries Check (pip check):** No broken requirements found.
 - Setup Steps: Followed SETUP.md successfully.
 
